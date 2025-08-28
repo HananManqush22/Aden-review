@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "461106068772",
+    "project_id": "adenreview-ebf99",
+    "storage_bucket": "adenreview-ebf99.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:461106068772:android:2c2d33a161ea7fbe2c47b1",
+        "android_client_info": {
+          "package_name": "com.example.aden_review"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClt2wwL4ovYiXdgi3WH3Xj6Pec9UEmSqE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
